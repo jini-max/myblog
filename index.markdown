@@ -12,3 +12,12 @@ layout: home
 </li>
 {% endfor %}
 </ul>
+<ul>
+<li>
+<a href="https://jini-max.github.io/a3/">a3 </a>
+</li>
+<li>
+<a href="https://github.com/thewecanzone/GitHubForDummiesReaders">GitHub For Dummies Repo
+</a>
+</li>
+</ul>
